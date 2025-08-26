@@ -1,0 +1,9 @@
+# Environment
+.env
+
+# SQLite database
+alerts.db
+
+# Python cache
+__pycache__/
+*.pyc
